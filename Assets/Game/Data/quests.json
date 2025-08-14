@@ -1,0 +1,184 @@
+{
+  "quests": [
+    {
+      "id": "find_aspect",
+      "title": "Find Your Aspect",
+      "description": "Speak to the Elder and choose your realm aspect.",
+      "type": "Main",
+      "isRepeatable": false,
+      "steps": [
+        {
+          "id": "talk_to_elder",
+          "description": "Speak with the village Elder",
+          "objective": "Talk to Elder",
+          "type": "Interact",
+          "targetId": "elder",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": []
+        },
+        {
+          "id": "choose_realm",
+          "description": "Choose your realm aspect at the shrine",
+          "objective": "Choose your realm",
+          "type": "Interact",
+          "targetId": "shrine",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": []
+        }
+      ],
+      "reward": {
+        "itemId": "",
+        "experiencePoints": 50,
+        "abilityId": "",
+        "cosmeticId": ""
+      }
+    },
+    {
+      "id": "ember_realm",
+      "title": "Ember's Trial",
+      "description": "Complete the trials of the Ember realm.",
+      "type": "Main",
+      "isRepeatable": false,
+      "steps": [
+        {
+          "id": "light_braziers",
+          "description": "Light the three braziers using your Flame Dash",
+          "objective": "Light 3 braziers",
+          "type": "Collect",
+          "targetId": "brazier",
+          "requiredCount": 3,
+          "timeLimit": 0,
+          "conditions": ["chosenRealm == Ember"]
+        },
+        {
+          "id": "solve_bridge",
+          "description": "Activate the rotating bridge mechanism",
+          "objective": "Activate bridge",
+          "type": "Interact",
+          "targetId": "bridge_switch",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": ["chosenRealm == Ember"]
+        },
+        {
+          "id": "reach_heartforge",
+          "description": "Navigate the collapsing platforms to reach the Heartforge",
+          "objective": "Reach Heartforge",
+          "type": "Reach",
+          "targetId": "heartforge",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": ["chosenRealm == Ember"]
+        }
+      ],
+      "reward": {
+        "itemId": "",
+        "experiencePoints": 100,
+        "abilityId": "ember_dash",
+        "cosmeticId": ""
+      }
+    },
+    {
+      "id": "ember_charm",
+      "title": "Lost Ember Charm",
+      "description": "Find the lost ember charm in the cave.",
+      "type": "Side",
+      "isRepeatable": false,
+      "steps": [
+        {
+          "id": "find_charm",
+          "description": "Search the cave for the lost ember charm",
+          "objective": "Find ember charm",
+          "type": "Collect",
+          "targetId": "ember_charm",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": []
+        }
+      ],
+      "reward": {
+        "itemId": "",
+        "experiencePoints": 25,
+        "abilityId": "",
+        "cosmeticId": "ember_cloak_tint"
+      }
+    },
+    {
+      "id": "tides_realm",
+      "title": "Tides' Trial",
+      "description": "Complete the trials of the Tides realm.",
+      "type": "Main",
+      "isRepeatable": false,
+      "steps": [
+        {
+          "id": "tides_intro",
+          "description": "Enter the Tides realm",
+          "objective": "Enter Tides realm",
+          "type": "Reach",
+          "targetId": "tides_entrance",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": ["chosenRealm == Tides"]
+        }
+      ],
+      "reward": {
+        "itemId": "",
+        "experiencePoints": 100,
+        "abilityId": "tides_glide",
+        "cosmeticId": ""
+      }
+    },
+    {
+      "id": "zephyr_realm",
+      "title": "Zephyr's Trial",
+      "description": "Complete the trials of the Zephyr realm.",
+      "type": "Main",
+      "isRepeatable": false,
+      "steps": [
+        {
+          "id": "zephyr_intro",
+          "description": "Enter the Zephyr realm",
+          "objective": "Enter Zephyr realm",
+          "type": "Reach",
+          "targetId": "zephyr_entrance",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": ["chosenRealm == Zephyr"]
+        }
+      ],
+      "reward": {
+        "itemId": "",
+        "experiencePoints": 100,
+        "abilityId": "zephyr_leap",
+        "cosmeticId": ""
+      }
+    },
+    {
+      "id": "stone_realm",
+      "title": "Stone's Trial",
+      "description": "Complete the trials of the Stone realm.",
+      "type": "Main",
+      "isRepeatable": false,
+      "steps": [
+        {
+          "id": "stone_intro",
+          "description": "Enter the Stone realm",
+          "objective": "Enter Stone realm",
+          "type": "Reach",
+          "targetId": "stone_entrance",
+          "requiredCount": 1,
+          "timeLimit": 0,
+          "conditions": ["chosenRealm == Stone"]
+        }
+      ],
+      "reward": {
+        "itemId": "",
+        "experiencePoints": 100,
+        "abilityId": "stone_stomp",
+        "cosmeticId": ""
+      }
+    }
+  ]
+} 

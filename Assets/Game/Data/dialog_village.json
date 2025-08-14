@@ -1,0 +1,501 @@
+{
+  "dialogs": [
+    {
+      "id": "elder_intro",
+      "lines": [
+        {
+          "speaker": "Elder",
+          "text": "Ah, Calder. The realms are stirring once again."
+        },
+        {
+          "speaker": "Calder",
+          "text": "What do you mean, Elder?"
+        },
+        {
+          "speaker": "Elder",
+          "text": "The four aspects - Ember, Tides, Zephyr, and Stone - call to those worthy."
+        },
+        {
+          "speaker": "Elder",
+          "text": "You must find your place among them."
+        }
+      ],
+      "options": [
+        {
+          "text": "I'm ready to find my aspect.",
+          "nextNode": "elder_task"
+        },
+        {
+          "text": "I need more time to prepare.",
+          "nextNode": "elder_wait"
+        }
+      ]
+    },
+    {
+      "id": "elder_task",
+      "lines": [
+        {
+          "speaker": "Elder",
+          "text": "Good. Speak to the realm representatives in the village."
+        },
+        {
+          "speaker": "Elder",
+          "text": "Each will test your values and show you their way."
+        },
+        {
+          "speaker": "Elder",
+          "text": "Then make your choice at the shrine."
+        }
+      ],
+      "options": [
+        {
+          "text": "I understand.",
+          "nextNode": "elder_end"
+        }
+      ],
+      "effects": [
+        {
+          "type": "startQuest",
+          "questId": "find_aspect"
+        }
+      ]
+    },
+    {
+      "id": "elder_wait",
+      "lines": [
+        {
+          "speaker": "Elder",
+          "text": "Take your time, young one."
+        },
+        {
+          "speaker": "Elder",
+          "text": "The choice of aspect is not to be rushed."
+        },
+        {
+          "speaker": "Elder",
+          "text": "Return when you are ready."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thank you, Elder.",
+          "nextNode": "elder_end"
+        }
+      ]
+    },
+    {
+      "id": "elder_end",
+      "lines": [
+        {
+          "speaker": "Elder",
+          "text": "May the realms guide you, Calder."
+        }
+      ],
+      "options": [
+        {
+          "text": "Goodbye.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "ember_npc",
+      "lines": [
+        {
+          "speaker": "Ember Guardian",
+          "text": "The flame calls to those with passion and determination."
+        },
+        {
+          "speaker": "Ember Guardian",
+          "text": "Do you have the fire within to face the trials ahead?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I am ready for any challenge.",
+          "nextNode": "ember_accept"
+        },
+        {
+          "text": "I prefer to think things through.",
+          "nextNode": "ember_reject"
+        }
+      ]
+    },
+    {
+      "id": "ember_accept",
+      "lines": [
+        {
+          "speaker": "Ember Guardian",
+          "text": "Your spirit burns bright, young one."
+        },
+        {
+          "speaker": "Ember Guardian",
+          "text": "The path of Ember may be right for you."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thank you for your guidance.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "ember_reject",
+      "lines": [
+        {
+          "speaker": "Ember Guardian",
+          "text": "Caution has its place, but fire requires boldness."
+        },
+        {
+          "speaker": "Ember Guardian",
+          "text": "Perhaps another aspect calls to you."
+        }
+      ],
+      "options": [
+        {
+          "text": "I understand.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "tides_npc",
+      "lines": [
+        {
+          "speaker": "Tides Guardian",
+          "text": "The waters flow with wisdom and adaptability."
+        },
+        {
+          "speaker": "Tides Guardian",
+          "text": "Can you bend like the river, yet remain true to your course?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I adapt to any situation.",
+          "nextNode": "tides_accept"
+        },
+        {
+          "text": "I prefer solid ground.",
+          "nextNode": "tides_reject"
+        }
+      ]
+    },
+    {
+      "id": "tides_accept",
+      "lines": [
+        {
+          "speaker": "Tides Guardian",
+          "text": "Your flexibility shows wisdom."
+        },
+        {
+          "speaker": "Tides Guardian",
+          "text": "The path of Tides may guide you well."
+        }
+      ],
+      "options": [
+        {
+          "text": "Thank you for your wisdom.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "tides_reject",
+      "lines": [
+        {
+          "speaker": "Tides Guardian",
+          "text": "Stability is valuable, but change is the nature of life."
+        },
+        {
+          "speaker": "Tides Guardian",
+          "text": "Seek the aspect that matches your nature."
+        }
+      ],
+      "options": [
+        {
+          "text": "I will consider this.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "zephyr_npc",
+      "lines": [
+        {
+          "speaker": "Zephyr Guardian",
+          "text": "The wind carries freedom and swift action."
+        },
+        {
+          "speaker": "Zephyr Guardian",
+          "text": "Do you seek the freedom to soar above all obstacles?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I value freedom above all.",
+          "nextNode": "zephyr_accept"
+        },
+        {
+          "text": "I prefer to stay grounded.",
+          "nextNode": "zephyr_reject"
+        }
+      ]
+    },
+    {
+      "id": "zephyr_accept",
+      "lines": [
+        {
+          "speaker": "Zephyr Guardian",
+          "text": "Your spirit yearns for the open sky."
+        },
+        {
+          "speaker": "Zephyr Guardian",
+          "text": "The path of Zephyr may set you free."
+        }
+      ],
+      "options": [
+        {
+          "text": "Freedom calls to me.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "zephyr_reject",
+      "lines": [
+        {
+          "speaker": "Zephyr Guardian",
+          "text": "The earth provides its own kind of freedom."
+        },
+        {
+          "speaker": "Zephyr Guardian",
+          "text": "Find the aspect that grounds your spirit."
+        }
+      ],
+      "options": [
+        {
+          "text": "I will find my path.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "stone_npc",
+      "lines": [
+        {
+          "speaker": "Stone Guardian",
+          "text": "The earth provides strength and unwavering resolve."
+        },
+        {
+          "speaker": "Stone Guardian",
+          "text": "Do you have the patience and strength to endure all trials?"
+        }
+      ],
+      "options": [
+        {
+          "text": "I am patient and strong.",
+          "nextNode": "stone_accept"
+        },
+        {
+          "text": "I prefer to move quickly.",
+          "nextNode": "stone_reject"
+        }
+      ]
+    },
+    {
+      "id": "stone_accept",
+      "lines": [
+        {
+          "speaker": "Stone Guardian",
+          "text": "Your foundation is solid and true."
+        },
+        {
+          "speaker": "Stone Guardian",
+          "text": "The path of Stone will make you unbreakable."
+        }
+      ],
+      "options": [
+        {
+          "text": "I will stand firm.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "stone_reject",
+      "lines": [
+        {
+          "speaker": "Stone Guardian",
+          "text": "Swiftness has its own strength."
+        },
+        {
+          "speaker": "Stone Guardian",
+          "text": "Seek the aspect that matches your pace."
+        }
+      ],
+      "options": [
+        {
+          "text": "I will find my rhythm.",
+          "nextNode": "end"
+        }
+      ]
+    },
+    {
+      "id": "shrine_choice",
+      "lines": [
+        {
+          "speaker": "Shrine",
+          "text": "The four aspects await your choice."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "Which realm calls to your heart?"
+        }
+      ],
+      "options": [
+        {
+          "text": "Ember - The Flame",
+          "nextNode": "shrine_ember"
+        },
+        {
+          "text": "Tides - The Waters",
+          "nextNode": "shrine_tides"
+        },
+        {
+          "text": "Zephyr - The Wind",
+          "nextNode": "shrine_zephyr"
+        },
+        {
+          "text": "Stone - The Earth",
+          "nextNode": "shrine_stone"
+        }
+      ]
+    },
+    {
+      "id": "shrine_ember",
+      "lines": [
+        {
+          "speaker": "Shrine",
+          "text": "You have chosen the path of Ember."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "The Flame Dash ability is now yours."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "Enter the portal to begin your trial."
+        }
+      ],
+      "options": [
+        {
+          "text": "Enter the Ember Realm",
+          "nextNode": "end"
+        }
+      ],
+      "effects": [
+        {
+          "type": "setRealm",
+          "realm": "Ember"
+        },
+        {
+          "type": "unlockAbility",
+          "abilityId": "ember_dash"
+        },
+        {
+          "type": "loadScene",
+          "sceneName": "Realm_Ember"
+        }
+      ]
+    },
+    {
+      "id": "shrine_tides",
+      "lines": [
+        {
+          "speaker": "Shrine",
+          "text": "You have chosen the path of Tides."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "The Water Glide ability will be yours."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "This realm is not yet accessible."
+        }
+      ],
+      "options": [
+        {
+          "text": "I understand.",
+          "nextNode": "end"
+        }
+      ],
+      "effects": [
+        {
+          "type": "setRealm",
+          "realm": "Tides"
+        }
+      ]
+    },
+    {
+      "id": "shrine_zephyr",
+      "lines": [
+        {
+          "speaker": "Shrine",
+          "text": "You have chosen the path of Zephyr."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "The Updraft Leap ability will be yours."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "This realm is not yet accessible."
+        }
+      ],
+      "options": [
+        {
+          "text": "I understand.",
+          "nextNode": "end"
+        }
+      ],
+      "effects": [
+        {
+          "type": "setRealm",
+          "realm": "Zephyr"
+        }
+      ]
+    },
+    {
+      "id": "shrine_stone",
+      "lines": [
+        {
+          "speaker": "Shrine",
+          "text": "You have chosen the path of Stone."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "The Tremor Stomp ability will be yours."
+        },
+        {
+          "speaker": "Shrine",
+          "text": "This realm is not yet accessible."
+        }
+      ],
+      "options": [
+        {
+          "text": "I understand.",
+          "nextNode": "end"
+        }
+      ],
+      "effects": [
+        {
+          "type": "setRealm",
+          "realm": "Stone"
+        }
+      ]
+    }
+  ]
+} 
